@@ -1,5 +1,10 @@
 # Nimbus Assistant — RAG Chatbot & AI Agent Demo
 
+## Live demo
+
+https://upwork-demo-w507-ai-full-stack-deve.vercel.app
+
+
 A live, deployable demo of a **retrieval-augmented (RAG) chatbot with streaming
 answers and agent-style query routing**, built on a lean Next.js / TypeScript
 stack — no separate Python backend, no external vector DB. It answers questions
