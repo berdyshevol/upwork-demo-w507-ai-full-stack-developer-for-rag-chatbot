@@ -1,0 +1,42 @@
+[
+  {
+    "id": "getting-started",
+    "title": "Getting Started with Nimbus",
+    "content": "Nimbus is a team cloud storage and file-sync service. To get started, create a free account with your work email, then download the Nimbus desktop app for macOS, Windows, or Linux. Any file you drop into your Nimbus folder syncs automatically to the cloud and to every device you have signed in. You can also invite teammates from the web dashboard to share folders and collaborate."
+  },
+  {
+    "id": "pricing-plans",
+    "title": "Pricing & Plans",
+    "content": "Nimbus has three pricing plans: Free, Pro, and Team. The Pro plan costs $9 per month and includes 1 TB of storage, unlimited devices, and 30-day version history. The Free plan is $0 and includes 5 GB of storage for a single user. The Team plan is $15 per user per month and adds shared team folders, admin controls, and priority support. Annual billing saves two months on Pro and Team."
+  },
+  {
+    "id": "file-sharing",
+    "title": "File Sharing & Links",
+    "content": "You can share any file or folder in Nimbus by creating a share link. Links can be view-only or allow editing, and you can protect them with a password or set an expiry date so access ends automatically. Recipients do not need a Nimbus account to open a shared link. You can revoke a share link at any time from the file's Sharing menu."
+  },
+  {
+    "id": "storage-limits",
+    "title": "Storage Limits",
+    "content": "Your storage limit depends on your plan: 5 GB on Free, 1 TB on Pro, and 5 TB pooled per member on Team. Files in the trash still count toward your quota until the trash is emptied. If you hit your limit, syncing pauses for new uploads but existing files stay available. You can free up space by emptying the trash or upgrading your plan."
+  },
+  {
+    "id": "security-encryption",
+    "title": "Security & Encryption",
+    "content": "Nimbus keeps your data secure with AES-256 encryption at rest and TLS 1.3 encryption in transit. Two-factor authentication (2FA) is available for every account and required for Team admins. We never sell your data, and access is protected by role-based permissions. Enterprise customers can enable single sign-on (SSO) and audit logging."
+  },
+  {
+    "id": "version-history",
+    "title": "Version History",
+    "content": "Nimbus keeps a version history of every file for 30 days on Pro and Team plans. If you edited or deleted a file by mistake, open the file's History panel to preview and restore any earlier version, including files you deleted last week. Restored files sync back to all your devices. Team admins can extend retention to 180 days."
+  },
+  {
+    "id": "supported-platforms",
+    "title": "Supported Platforms",
+    "content": "Nimbus runs on Windows, macOS, and Linux desktops, on iOS and Android phones and tablets, and in any modern web browser. The mobile apps support automatic camera-roll backup and offline access to starred files. All platforms stay in sync in real time so your latest changes are everywhere within seconds."
+  },
+  {
+    "id": "billing-refunds",
+    "title": "Billing & Refunds",
+    "content": "Nimbus bills your card on the same day each month, or once a year if you chose annual billing. You can change or cancel your plan anytime from Settings; cancelling stops future charges and keeps your account on the Free plan. We offer a 14-day money-back refund on your first paid invoice — contact support to request one."
+  }
+]

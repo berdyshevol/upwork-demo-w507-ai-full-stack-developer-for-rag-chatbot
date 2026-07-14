@@ -1,0 +1,8 @@
+{
+  "total": 9,
+  "passing": 9,
+  "spec_files": [
+    "tests/chat.spec.ts",
+    "tests/byok.spec.ts"
+  ]
+}
